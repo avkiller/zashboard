@@ -18,7 +18,7 @@ export const getLogConnectionID = (payload: string) => {
   }
 
   // 2. 匹配直接以连接ID开头的格式，如 [1417998225 0ms] 或 [1417998225]
-  const matchDirect = clean.match(/^\[(\d+)(?:\s+\d+(?:ms|µs|s))?\]/)
+  const matchDirect = clean.match(/^\[(\d+)(?:\s+[^\]]+)?\]/)
   if (matchDirect) {
     return matchDirect[1]
   }
