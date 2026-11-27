@@ -46,7 +46,6 @@ export default defineComponent({
         'aborted',
         'refused',
         // DNS 动作类
-        'dns: ',
         'dns: match',
         'dns: exchange',
         'dns: refreshed',
