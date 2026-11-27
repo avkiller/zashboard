@@ -53,10 +53,10 @@ export default defineComponent({
         'dns: lookup',
         'dns: cached',
         'disable-cache',
-        'IN A',
-        'IN AAAA',
-        'IN CNAME',
-        'IN HTTPS',
+        'dns: exchanged CNAME',
+        'dns: exchanged HTTPS',
+        'dns: exchanged A',
+        'dns: exchanged AAAA',
         'domain:',
         // 路由匹配类
         'router: match',
@@ -103,9 +103,8 @@ export default defineComponent({
 
       pushCleanType(type)
 
-      const lowerPayload = log.visiblePayload.toLowerCase()
           for (const keyword of STATUS_KEYWORDS) {
-        if (lowerPayload.includes(keyword)) {
+        if (log.visiblePayload.includes(keyword)) {
           pushCleanType(keyword)
             }
           }
@@ -122,9 +121,8 @@ export default defineComponent({
 
       pushCleanType(type)
 
-          const lowerPayload = visiblePayload.toLowerCase()
           for (const keyword of STATUS_KEYWORDS) {
-        if (lowerPayload.includes(keyword)) {
+        if (log.visiblePayload.includes(keyword)) {
           pushCleanType(keyword)
             }
           }
