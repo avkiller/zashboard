@@ -45,6 +45,9 @@ export default defineComponent({
         'timeout',
         'aborted',
         'refused',
+        'inbound connection from',
+        'inbound connection to',
+        'outbound connection to ',
         // DNS 动作类
         'dns: match',
         'dns: exchange',
